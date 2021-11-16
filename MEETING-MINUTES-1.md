@@ -25,4 +25,4 @@ End Time: [10:45]
 |Create GitHub repo	|NA|            15/11/2021
 |Create Slack channel	|FN|	        08/11/2021
 |Completing SRS	        |JJ, FN, NA, BN|15/11/2021
-|Research about coding standards	|JJ, FN, NA, BN	|15/11/2021
+|Research about coding standards	|JJ, FN, NA, BN	|12/11/2021
