@@ -33,7 +33,7 @@ Bupasha A Noor Rahman Khan - 1722420642
 
 
 
-
+# Chapter1
 # Introduction
 
 Every human being has a fundamental right to health care. Bangladesh's healthcare system is mostly government-funded and provided at little or no cost. However, there are a number of disadvantages to this. Because of the vast number of patients, government hospitals fail to afford high-quality care. As a consequence, thousands of private hospitals have sprouted up to meet the public's increasing demand for high-quality health care. When someone needs to use the services of a hospital, he must first obtain information about the hospital. This information is not only difficult to obtain, but it can also be hard to comprehend in some situations. However, since the internet is now in everyone's hands, the world has shrunk to the size of a village. The COVID epidemic has shook the whole planet. Obtaining healthcare services in this situation comes with many challenges. Going to the doctor has become somewhat alarming since the COVID virus has expanded everywhere and is infectious. As a result, the physical journey is quite risky. That's why using our online app is considerably safer and sufficient. "MediCareBD" is a web app-based app. This web app is used to provide health care services. It is an online platform where consumers can identify doctors and make appointments based on their preferences or needs.
@@ -82,6 +82,8 @@ can pay for it.
 
 ## 1.5 Risk Definition
 * The user’s and doctor’s activity may be interrupted due to poor network.
+
+# Chapter-2
 
 # 2. Overall Description
 A good health care system can play an important role in any countries medical section. Here, we
@@ -153,6 +155,8 @@ Technologies for implementation:
 * 	Users can read and write English.
 * 	Users are familiar with web browsing and can interact with web application
 * 	Users must have internet connection.
+
+Chapter-3
 
 #  3. Requirements
 
@@ -261,7 +265,7 @@ I want to get emergency services such as ambulance services, oxygen services and
                               
  # Appendices
 
- # 4. GLOSSARY:
+##  GLOSSARY:
 •SRS: A software requirements specification (SRS) is a description of a software system that will be produced. The software requirements specification brings out functional and non-functional requirements, as well as a set of use cases that explain how the software should interact with the user for a seamless interaction.
 
 
