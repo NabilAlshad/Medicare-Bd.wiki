@@ -123,10 +123,10 @@ Technologies for implementation:
 
 ## 3.1 Functional Requirements:
 
-** 1. As a user (admin)**
-       He/she can update information regarding doctors, and the service system as well as they can view the whole system.
+** 1. As a user (admin)
+     He/she can update information regarding doctors, and the service system as well as they can view the whole system.
 
-** confirmation:**
+ confirmation:
       * Admin has to answer some questions for login and another admin can make anyone as admin.
       * After login as admin, they need to go to the View profile.
       * admin can update doctor information such as list of specialist doctors
@@ -192,6 +192,7 @@ Technologies for implementation:
 
  **9.As a user (patient)**
      I want to send my fees through an online payment method, so that I can take confirmation appointments without any problem.
+
 ** Confirmation:**
 * the patient can see the option of sending money.
 * Patients can check their balance in payment window.
