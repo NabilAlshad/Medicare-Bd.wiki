@@ -5,7 +5,7 @@ Date/Location: 16-November-2021 at 10.00
 ## Information Updates/Reminders
 ================================
 
-* The next 4-6 weeks, we are going to work on our project, which is a Medical Health Care system.
+* The next 6-7 weeks, we are going to work on our project, which is a Medical Health Care system.
 * Everyone already has leaned and able to use git, github wiki’s, Trello, Slack.
 
 ### Decisions Needed
