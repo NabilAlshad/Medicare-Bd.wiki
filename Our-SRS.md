@@ -96,3 +96,148 @@ service to all, regardless of one’s gender, status, age. Where no one will be 
 MediCareBD is the non-stop service center that comes with a good range of services to provide.
 Here the services are fast and efficient. Patient’s health is the first priority of this web app. This is
 a user-friendly based web app.
+
+##  2.3 Operating Environment:  
+The system is divided into two major parts. One for the admin panel and one for the rest of the users. The admin panel is used to enter and update information regarding doctors, and the service system. And the other section offers various key features for general users, allowing them to receive rapid and effective healthcare.
+Technologies for implementation:
+*    HTML
+*    CSS
+*    Bootstrap
+*    JavaScript
+*    React JS
+*    Mongoose (mongodb framework)
+*    Express JS ( A node Js framework)
+
+##  2.4 Constraints 
+* 	We have to develop the applications in the JavaScript language
+* 	Developed system must work in the client’s OS environment
+* 	The System must be user friendly.
+* 	This is the non-stop service center, that comes with a good range of services to provide.
+* 	The System must be finished smoothly before the deadline.
+##  2.5 Assumptions
+•	Users have devices which support internet service.
+•	Users can read and write English.
+•	Users are familiar with web browsing and can interact with web application
+•	Users must have internet connection.
+
+# 3. Requirements
+
+## 3.1 Functional Requirements:
+
+1. 	As a user (admin)
+
+He/she can update information regarding doctors, and the service system as well as they can view the whole system.
+### confirmation:
+* 	Admin has to answer some questions for login and another admin can make anyone as admin.
+*  	After login as admin, they need to go to the View profile.
+*  	admin can update doctor information such as list of specialist doctors
+*  	They will enter the new information
+*  	This information then replaces the old information with the database.
+*  	Admin can view the amount of oxygen, available blood group and available ambulance services. 
+
+### 2. As a user (doctor\patient)
+
+  anyone can be a user and the admin will decide it by their requirement.
+
+
+### 	User has to put name, email id, password, address, contact number, category
+### 	After confirmation of login, users can view their particular services.
+### 	User can update and delete their information 
+
+
+## 	3. As a user (patient)
+ I can search for available doctors of a particular field. So, that I can choose my own doctors
+•	The user should be able to enter the first name of a doctor to searched for
+•	The system displays all doctors to the patient as their criteria.
+•	The system shall display the doctor available time.
+
+       ##  4. As a user (patient)
+I want to book an appointment so that I can see the doctor and take proper medication for my illness.
+
+
+
+
+### Confirmation:
+
+* 	User has to select an Appointment option.
+* 	Users need to select a particular medical field to choose a doctor.
+* 	User can see the list of doctors where he/she can select one.
+* 	User has to set a date and time to fix an appointment.
+* 	If the date and time matches with doctors selected timing, then user can see his/her appointment as booked.
+
+## 5.As a user (patient)
+
+I want to see my prescription in my profile, so that I can use it later or get help from it.
+
+### Confirmation:
+* Users can select the option where he/she can see the prescription.
+* Users can see the list of prescriptions that the doctors gave.
+
+## 6. As a user (doctor)
+I want to consult with my patients and prescribe them medicine if needed so that patients can get necessary treatments.
+
+### Confirmation:
+* Doctors can view all the previous reports.
+* Doctors can update their previous prescription.
+* Doctors can send prescriptions as pdf format.
+
+### 7. As a user (doctor) 
+I can set my available time so that patients can easily take to me.
+
+### Confirmation:
+* The doctor will enter the time when he\she will be available.
+* This information is saved in the database.
+
+## 8.As a user(doctor) 
+
+I want to receive my fees through an online payment method, so that I can take it without any problem.
+
+
+### Confirmation:
+* Doctors can see the option a check payment
+* Doctors can check their balance in payment window.
+
+## 9.As a user (patient) 
+
+I want to send my fees through an online payment method, so that I can take confirmation appointments without any problem.
+Confirmation
+* 	the patient   can see the option of sending money.
+* 	Patients can check their balance in payment window.
+
+## 10. As a user (patient)
+
+I want to get emergency services such as ambulance services, oxygen services and blood bank services. So, I can get these services.
+
+### confirmation:
+* 	User has to name, email id, password, address, contact number, Blood group etc.
+* 	User have to select which service he/she needed (ambulance, oxygen and blood bank)
+* 	Users will be able to see if ambulance, oxygen and blood bank services are available or not.
+* 	Users can view full details of these ambulance, oxygen and blood bank services.
+* 	Users can request for these services.
+
+# 3.2 Non Functional Requirements:
+
+* Performance Requirements:
+1. 	The web app must be available 24 hours with an internet connection.  The computer will store both the application and the database.
+2.      The site should load in 3 seconds when the number of simultaneous users is less than 10003. Each request should be processed within 10 seconds
+
+* Error Handling:
+1.	 The operating system must handle predicted and unexpected failures in a way that   prevents data loss and prolonged downtime.
+2.	System will use secure database.
+3.	The system must be able to recover from failures like power down, so it should be convenient to have a power generator that runs automatically if the power supply fails.
+4.	All normal users can just see or write information in their particular section but they can not edit or modify others information without their permission.
+
+* Safety Requirements:
+1.	System use must not cause any harm to human users.
+2.	System shutdown in the case of a cyberattack.
+3.	The software system protects sensitive data and restricts access to it to only those who are permitted. For example, the website will not save any card information supplied by customers throughout the checkout payment process.
+                              
+ # Appendices
+
+ # 4. GLOSSARY:
+•SRS: A software requirements specification (SRS) is a description of a software system that will be produced. The software requirements specification brings out functional and non-functional requirements, as well as a set of use cases that explain how the software should interact with the user for a seamless interaction.
+
+
+
+
+
