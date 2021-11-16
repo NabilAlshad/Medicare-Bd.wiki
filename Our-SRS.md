@@ -124,7 +124,7 @@ Technologies for implementation:
 
 ## 3.1 Functional Requirements:
 
-** 1. As a user (admin)**
+###  1. As a user (admin)
       He/she can update information regarding doctors, and the service system as well as they can view the whole system.
 
 ### confirmation:
@@ -163,14 +163,13 @@ Technologies for implementation:
 * 	If the date and time matches with doctors selected timing, then user can see his/her appointment as booked.
 
 ###   5.As a user (patient)
-
-   I want to see my prescription in my profile, so that I can use it later or get help from it.
+      I want to see my prescription in my profile, so that I can use it later or get help from it.
 
 ### Confirmation:
 * Users can select the option where he/she can see the prescription.
 * Users can see the list of prescriptions that the doctors gave.
 
-## 6. As a user (doctor)
+###  6. As a user (doctor)
      I want to consult with my patients and prescribe them medicine if needed so that patients can get necessary treatments.
 
 ### Confirmation:
