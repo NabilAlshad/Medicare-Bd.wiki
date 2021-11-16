@@ -124,8 +124,8 @@ Technologies for implementation:
 
 **## 3.1 Functional Requirements:**
 
-     ** 1. As a user (admin)**
-           He/she can update information regarding doctors, and the service system as well as they can view the whole system.
+** 1. As a user (admin)**
+      He/she can update information regarding doctors, and the service system as well as they can view the whole system.
 
 **### confirmation:**
       * Admin has to answer some questions for login and another admin can make anyone as admin.
@@ -140,16 +140,16 @@ Technologies for implementation:
 
 **### confirmation:**
 
-### 	User has to put name, email id, password, address, contact number, category
-### 	After confirmation of login, users can view their particular services.
-### 	User can update and delete their information 
+      * User has to put name, email id, password, address, contact number, category
+      * After confirmation of login, users can view their particular services.
+      *  User can update and delete their information 
 
 
 **##  3. As a user (patient)**
- I can search for available doctors of a particular field. So, that I can choose my own doctors
-•	The user should be able to enter the first name of a doctor to searched for
-•	The system displays all doctors to the patient as their criteria.
-•	The system shall display the doctor available time.
+         I can search for available doctors of a particular field. So, that I can choose my own doctors
+     •	The user should be able to enter the first name of a doctor to searched for
+     •	The system displays all doctors to the patient as their criteria.
+     •	The system shall display the doctor available time.
 
 **  ##  4. As a user (patient)**
            I want to book an appointment so that I can see the doctor and take proper medication for my illness.
