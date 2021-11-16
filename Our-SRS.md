@@ -1,34 +1,35 @@
- # Software Requirements Specification
-   for
-   Healthcare Service Application
-   MediCareBD
+# Software Requirements Specification
+      
+**for**
 
-                                 
+**Healthcare Service Application**
+
+**MediCareBD**
+        
+***
+                    
 
 #  Prepared by:
+
+ Quazi Md. Nabil Alshad - 1731145642
+
+ Fabiha Noor - 1812151642 
+
+ Jefrina Jahangir - 1812743642 
+ 
+Bupasha A Noor Rahman Khan - 1722420642    
+***
+                                                                                                                  
+
                                               
-** Name: Quazi Md. Nabil Alshad **
-                                               
-**ID:1731145642**
-                                               
-**Name: Fabiha Noor **
-                                               
-**ID:1812151642 **
-                                               
-**Name: Jefrina Jahangir**
-                                               
-**ID:1812743642    **
-                                               
-**Name: Bupasha A Noor Rahman Khan**
-                                              
- **ID:1722420642      **                                                                                                                
+ 
 
 
-# North South University
-# Software Engineering (CSE - 327)
+**North South University**
 
-                                                     
-###    15 November 2021
+**Software Engineering (CSE - 327)**
+
+**15 November 2021**
 
 
 
