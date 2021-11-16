@@ -192,11 +192,12 @@ I can set my available time so that patients can easily take to me.
 * Doctors can see the option a check payment
 * Doctors can check their balance in payment window.
 
-## 9.As a user (patient) 
-    I want to send my fees through an online payment method, so that I can take confirmation appointments without any problem.
-Confirmation
-* 	the patient   can see the option of sending money.
-* 	Patients can check their balance in payment window.
+## 9.As a user (patient)
+I want to send my fees through an online payment method, so that I can take confirmation
+appointments without any problem.
+### Confirmation
+• the patient can see the option of sending money.
+• Patients can check their balance in payment window.
 
 ## 10. As a user (patient)
 
