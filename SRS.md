@@ -156,7 +156,7 @@ Technologies for implementation:
 * 	Users are familiar with web browsing and can interact with web application
 * 	Users must have internet connection.
 
-Chapter-3
+# Chapter-3
 
 #  3. Requirements
 
@@ -265,7 +265,7 @@ I want to get emergency services such as ambulance services, oxygen services and
                               
  # Appendices
 
-##  GLOSSARY:
+## Glossary:
 •SRS: A software requirements specification (SRS) is a description of a software system that will be produced. The software requirements specification brings out functional and non-functional requirements, as well as a set of use cases that explain how the software should interact with the user for a seamless interaction.
 
 
