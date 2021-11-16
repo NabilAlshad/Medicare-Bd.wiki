@@ -1,6 +1,3 @@
->
-***
-
 
 # Introduction
 
@@ -126,7 +123,7 @@ Technologies for implementation:
 
 ## 3.1 Functional Requirements:
 
- ** 1. As a user (admin)**
+** 1. As a user (admin)**
        He/she can update information regarding doctors, and the service system as well as they can view the whole system.
 
 ** confirmation:**
