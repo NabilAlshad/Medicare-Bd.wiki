@@ -120,7 +120,7 @@ Technologies for implementation:
 •	Users are familiar with web browsing and can interact with web application
 •	Users must have internet connection.
 
-**# 3. Requirements**
+#  3. Requirements
 
 **## 3.1 Functional Requirements:**
 
