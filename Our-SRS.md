@@ -115,10 +115,10 @@ Technologies for implementation:
 * 	This is the non-stop service center, that comes with a good range of services to provide.
 * 	The System must be finished smoothly before the deadline.
 ##  2.5 Assumptions
-•	Users have devices which support internet service.
-•	Users can read and write English.
-•	Users are familiar with web browsing and can interact with web application
-•	Users must have internet connection.
+* 	Users have devices which support internet service.
+* 	Users can read and write English.
+* 	Users are familiar with web browsing and can interact with web application
+* 	Users must have internet connection.
 
 #  3. Requirements
 
@@ -147,11 +147,11 @@ Technologies for implementation:
 
 ##  3. As a user (patient)
          I can search for available doctors of a particular field. So, that I can choose my own doctors
-     •	The user should be able to enter the first name of a doctor to searched for
-     •	The system displays all doctors to the patient as their criteria.
-     •	The system shall display the doctor available time.
+    *  The user should be able to enter the first name of a doctor to searched for
+    *  The system displays all doctors to the patient as their criteria.
+    * The system shall display the doctor available time.
 
-  ##  4. As a user (patient)
+  ###   4. As a user (patient)
            I want to book an appointment so that I can see the doctor and take proper medication for my illness.
 
 ### Confirmation:
@@ -162,7 +162,7 @@ Technologies for implementation:
 * 	User has to set a date and time to fix an appointment.
 * 	If the date and time matches with doctors selected timing, then user can see his/her appointment as booked.
 
-##  5.As a user (patient)
+###   5.As a user (patient)
 
    I want to see my prescription in my profile, so that I can use it later or get help from it.
 
@@ -171,7 +171,7 @@ Technologies for implementation:
 * Users can see the list of prescriptions that the doctors gave.
 
 ## 6. As a user (doctor)
-I want to consult with my patients and prescribe them medicine if needed so that patients can get necessary treatments.
+     I want to consult with my patients and prescribe them medicine if needed so that patients can get necessary treatments.
 
 ### Confirmation:
 * Doctors can view all the previous reports.
@@ -185,22 +185,20 @@ I can set my available time so that patients can easily take to me.
 * The doctor will enter the time when he\she will be available.
 * This information is saved in the database.
 
-## 8.As a user(doctor) 
+ ###  8.As a user(doctor) 
      I want to receive my fees through an online payment method, so that I can take it without any problem.
 
 ### Confirmation:
 * Doctors can see the option a check payment
 * Doctors can check their balance in payment window.
 
-## 9.As a user (patient)
-I want to send my fees through an online payment method, so that I can take confirmation
-appointments without any problem.
+ ### 9.As a user (patient)
+      I want to send my fees through an online payment method, so that I can take confirmation appointments without any problem.
 ### Confirmation
 * the patient can see the option of sending money.
 * Patients can check their balance in payment window.
 
 ## 10. As a user (patient)
-
       I want to get emergency services such as ambulance services, oxygen services and blood bank services. So, I can get these services.
 
 ### confirmation:
