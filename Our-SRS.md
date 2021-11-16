@@ -120,42 +120,39 @@ Technologies for implementation:
 •	Users are familiar with web browsing and can interact with web application
 •	Users must have internet connection.
 
-# 3. Requirements
+**# 3. Requirements**
 
-## 3.1 Functional Requirements:
+**## 3.1 Functional Requirements:**
 
-1. 	As a user (admin)
+     ** 1. As a user (admin)**
+           He/she can update information regarding doctors, and the service system as well as they can view the whole system.
 
-He/she can update information regarding doctors, and the service system as well as they can view the whole system.
-### confirmation:
-* 	Admin has to answer some questions for login and another admin can make anyone as admin.
-*  	After login as admin, they need to go to the View profile.
-*  	admin can update doctor information such as list of specialist doctors
-*  	They will enter the new information
-*  	This information then replaces the old information with the database.
-*  	Admin can view the amount of oxygen, available blood group and available ambulance services. 
+**### confirmation:**
+      * Admin has to answer some questions for login and another admin can make anyone as admin.
+      * After login as admin, they need to go to the View profile.
+      * admin can update doctor information such as list of specialist doctors
+      * They will enter the new information
+      * This information then replaces the old information with the database.
+      * Admin can view the amount of oxygen, available blood group and available ambulance services. 
 
-### 2. As a user (doctor\patient)
+**### 2. As a user (doctor\patient)**
+         anyone can be a user and the admin will decide it by their requirement.
 
-  anyone can be a user and the admin will decide it by their requirement.
-
+**### confirmation:**
 
 ### 	User has to put name, email id, password, address, contact number, category
 ### 	After confirmation of login, users can view their particular services.
 ### 	User can update and delete their information 
 
 
-## 	3. As a user (patient)
+**##  3. As a user (patient)**
  I can search for available doctors of a particular field. So, that I can choose my own doctors
 •	The user should be able to enter the first name of a doctor to searched for
 •	The system displays all doctors to the patient as their criteria.
 •	The system shall display the doctor available time.
 
-       ##  4. As a user (patient)
-I want to book an appointment so that I can see the doctor and take proper medication for my illness.
-
-
-
+**  ##  4. As a user (patient)**
+           I want to book an appointment so that I can see the doctor and take proper medication for my illness.
 
 ### Confirmation:
 
@@ -189,24 +186,21 @@ I can set my available time so that patients can easily take to me.
 * This information is saved in the database.
 
 ## 8.As a user(doctor) 
-
-I want to receive my fees through an online payment method, so that I can take it without any problem.
-
+     I want to receive my fees through an online payment method, so that I can take it without any problem.
 
 ### Confirmation:
 * Doctors can see the option a check payment
 * Doctors can check their balance in payment window.
 
 ## 9.As a user (patient) 
-
-I want to send my fees through an online payment method, so that I can take confirmation appointments without any problem.
+    I want to send my fees through an online payment method, so that I can take confirmation appointments without any problem.
 Confirmation
 * 	the patient   can see the option of sending money.
 * 	Patients can check their balance in payment window.
 
 ## 10. As a user (patient)
 
-I want to get emergency services such as ambulance services, oxygen services and blood bank services. So, I can get these services.
+      I want to get emergency services such as ambulance services, oxygen services and blood bank services. So, I can get these services.
 
 ### confirmation:
 * 	User has to name, email id, password, address, contact number, Blood group etc.
