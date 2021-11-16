@@ -1,4 +1,4 @@
-# W!elcome to the project-cse327 wiki
+# Welcome to the project-cse327 wiki
 
 # Introduction
 
