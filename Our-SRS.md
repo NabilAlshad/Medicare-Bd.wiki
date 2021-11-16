@@ -196,8 +196,8 @@ I can set my available time so that patients can easily take to me.
 I want to send my fees through an online payment method, so that I can take confirmation
 appointments without any problem.
 ### Confirmation
-• the patient can see the option of sending money.
-• Patients can check their balance in payment window.
+* the patient can see the option of sending money.
+* Patients can check their balance in payment window.
 
 ## 10. As a user (patient)
 
