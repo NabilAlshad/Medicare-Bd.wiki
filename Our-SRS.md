@@ -137,7 +137,7 @@ Technologies for implementation:
 **2. As a user (doctor\patient)**
  Anyone can be a user and the admin will decide it by their requirement.
 
-** confirmation:**
+**confirmation:**
  *  User has to put name, email id, password, address, contact number, category
  *  After confirmation of login, users can view their particular services.
  *  User can update and delete their information 
