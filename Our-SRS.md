@@ -12,4 +12,13 @@ The objective of developing “MediCareBD” is to help consumers with all kinds
 *  Marketing Department
 *  Project Testers
 
-
+# 1.3 Intended Use
+* Developer: Developers may use this SRS to quickly determine what the project is about, which
+features to focus on, which aspects to improve, and whether there is opportunity for additional
+features or functionalities in any upgrade.
+* Marketing Department: This SRS may be used by the marketing department to gain a sense
+of what they want to advertise, as well as what the project's features are and how they will
+benefit clients or users.
+* Project Testers: This SRS may be used by testers to conduct software testing in accordance
+with specifications. This will improve testing coordination since testers will be able to effectively
+choose where to look and what issue or bug to check for.
