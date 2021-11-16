@@ -135,13 +135,12 @@ Technologies for implementation:
 * Admin can view the amount of oxygen, available blood group and available ambulance services. 
 
 **2. As a user (doctor\patient)**
-anyone can be a user and the admin will decide it by their requirement.
+ Anyone can be a user and the admin will decide it by their requirement.
 
 ** confirmation:**
  *  User has to put name, email id, password, address, contact number, category
  *  After confirmation of login, users can view their particular services.
  *  User can update and delete their information 
-
 
 **3. As a user (patient)**
          I can search for available doctors of a particular field. So, that I can choose my own doctors
