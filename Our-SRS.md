@@ -144,6 +144,7 @@ Technologies for implementation:
 
 **3. As a user (patient)**
          I can search for available doctors of a particular field. So, that I can choose my own doctors
+
 **Confirmation**
 *  The user should be able to enter the first name of a doctor to searched for
 *  The system displays all doctors to the patient as their criteria.
@@ -162,43 +163,44 @@ I want to book an appointment so that I can see the doctor and take proper medic
 
 **5.As a user (patient)**
 I want to see my prescription in my profile, so that I can use it later or get help from it.
-** Confirmation:**
+
+**Confirmation:**
 * Users can select the option where he/she can see the prescription.
 * Users can see the list of prescriptions that the doctors gave.
 
-** 6. As a user (doctor)**
+**6. As a user (doctor)**
 I want to consult with my patients and prescribe them medicine if needed so that patients can get necessary treatments.
 
-** Confirmation:**
+**Confirmation:**
 * Doctors can view all the previous reports.
 * Doctors can update their previous prescription.
 * Doctors can send prescriptions as pdf format.
 
-**7. As a user (doctor) **
+**7. As a user (doctor)**
 I can set my available time so that patients can easily take to me.
 
-** Confirmation:**
+**Confirmation:**
 * The doctor will enter the time when he\she will be available.
 * This information is saved in the database.
 
-**  8.As a user(doctor) **
+**8. As a user(doctor)**
 I want to receive my fees through an online payment method, so that I can take it without any problem.
 
-** Confirmation:**
+**Confirmation:**
 * Doctors can see the option a check payment
 * Doctors can check their balance in payment window.
 
-**9.As a user (patient)**
+**9. As a user (patient)**
 I want to send my fees through an online payment method, so that I can take confirmation appointments without any problem.
 
-** Confirmation:**
+**Confirmation:**
 * the patient can see the option of sending money.
 * Patients can check their balance in payment window.
 
 **10. As a user (patient)**
 I want to get emergency services such as ambulance services, oxygen services and blood bank services. So, I can get these services.
 
-** confirmation:**
+**confirmation:**
 * User has to name, email id, password, address, contact number, Blood group etc.
 * User have to select which service he/she needed (ambulance, oxygen and blood bank)
 * Users will be able to see if ambulance, oxygen and blood bank services are available or not.
