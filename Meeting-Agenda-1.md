@@ -1,22 +1,19 @@
 # Meeting Agenda
 
-Date/Location: 16-November-2021 at 10.00
+Date/Location: Google Meet, 16-November-2021 at 10.00
 
 ## Information Updates/Reminders
-================================
 
 * The next 6-7 weeks, we are going to work on our project, which is a Medical Health Care system.
 * Everyone already has leaned and able to use git, github wiki’s, Trello, Slack.
 
 ### Decisions Needed
-====================
 
 * Decision about the programming language that the team will use in the project.
 * Decision about the frameworks (for implementation purposes) that the team will use in the project.
 
 
 ## General Items
-================
 
 * We will need a Trello board created for this project and team for managing the project goal steps. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
 
