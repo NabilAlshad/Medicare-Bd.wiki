@@ -7,3 +7,9 @@ Every human being has a fundamental right to health care. Bangladesh's healthcar
 # 1.1 Purpose
 The objective of developing “MediCareBD” is to help consumers with all kinds of health services. The consumer can quickly get an appointment with a trusted doctor by scheduling time and serial. There will be a payment system for getting appointments. Users can also get emergency services. Because of the COVID situation, doctors are having hard time as they are not sitting in their chambers regularly, so they can prescribe their patients online.
  
+# 1.2 Intended Audience
+• Developer
+• Marketing Department
+• Project Testers
+ 
+
