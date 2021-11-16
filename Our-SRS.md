@@ -1,28 +1,34 @@
-                             # Software Requirements Specification
-                                                    # for
-                                 # Healthcare Service Application
-                                              #  MediCareBD
+# Software Requirements Specification
+# for
+# Healthcare Service Application
+#  MediCareBD
 
                                  
 
+#  Prepared by:
+                                              
+** Name: Quazi Md. Nabil Alshad **
+                                               
+**ID:1731145642**
+                                               
+**Name: Fabiha Noor **
+                                               
+**ID:1812151642 **
+                                               
+**Name: Jefrina Jahangir**
+                                               
+**ID:1812743642    **
+                                               
+**Name: Bupasha A Noor Rahman Khan**
+                                              
+ **ID:1722420642      **                                                                                                                
 
-             #  Prepared by:
-                                              ** Name: Quazi Md. Nabil Alshad **
-                                               **ID:1731145642**
-                                               **Name: Fabiha Noor **
-                                               **ID:1812151642 **
-                                               **Name: Jefrina Jahangir**
-                                               **ID:1812743642    **
-                                               **Name: Bupasha A Noor Rahman Khan**
-                                               **ID:1722420642      **                                                                                                                
 
-
-
-                                      #    North South University
-#                                   Software Engineering (CSE - 327)
+# North South University
+# Software Engineering (CSE - 327)
 
                                                      
-                                                       ###    15 November 2021
+###    15 November 2021
 
 
 
