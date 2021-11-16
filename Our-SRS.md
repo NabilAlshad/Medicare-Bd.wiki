@@ -123,10 +123,10 @@ Technologies for implementation:
 
 ## 3.1 Functional Requirements:
 
-** 1. As a user (admin)
+**1. As a user (admin)**
      He/she can update information regarding doctors, and the service system as well as they can view the whole system.
 
- confirmation:
+ **confirmation:**
       * Admin has to answer some questions for login and another admin can make anyone as admin.
       * After login as admin, they need to go to the View profile.
       * admin can update doctor information such as list of specialist doctors
@@ -138,10 +138,9 @@ Technologies for implementation:
          anyone can be a user and the admin will decide it by their requirement.
 
 ** confirmation:**
-
-      *  User has to put name, email id, password, address, contact number, category
-      *  After confirmation of login, users can view their particular services.
-      *  User can update and delete their information 
+ *  User has to put name, email id, password, address, contact number, category
+ *  After confirmation of login, users can view their particular services.
+ *  User can update and delete their information 
 
 
   **3. As a user (patient)**
