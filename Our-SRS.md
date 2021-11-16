@@ -42,9 +42,57 @@ can pay for it.
 * To provide the middleman service between doctor and patient.
 * To let the user know more about doctor details.
 * To provide user access to the prescriptions anytime and anywhere.
-* 3. Goals:
+## 3. Goals:
 * Our goal is to make the doctor patient path more transparent with our features.
 * Our goal is to help users by providing health service information online.
 
 # 1.5 Risk Definition
 * The user’s and doctor’s activity may be interrupted due to poor network.
+
+# 2. Overall Description
+A good health care system can play an important role in any countries medical section. Here, we
+are planning to design an online-based health care system that can reduce the communication gap
+between doctor-patient. When someone want to use the services of a hospital, however, he must
+first gather information on the hospital. This knowledge is not only tough to get by, but it can also
+be difficult to comprehend in some circumstances. However, now the world has turned into a
+global village due to the net being in the palm of hands. All the country people having the access
+to the internet can reach the surface of getting help from this platform. This web app works for
+health care services. This is possibly the best way to provide the patients with the best possible 
+care in the comfort of their homes. This web app will help patients to register appointments, get
+prescriptions from doctors, patients also have the comfort to choose their doctors, doctors can
+update their previous prescription as well, also there will be all history about the patient's
+backgrounds. In addition, Emergency services like- oxygen, ambulance, and blood bank service
+can be provided to the patients. This web app for a great purpose that, it will be providing a quick
+service to all, regardless of one’s gender, status, age. Where no one will be neglected or less
+valued. MediCareBD is the non-stop service center, that comes with a good range of services to
+provide. Here the services are fast and efficient. Patient’s health is the first priority of this web
+app. This is user friendly based web app.
+
+# 2.1 User Classes and Characteristics:
+This web app works for health care services. This web based application will help sick people or
+related to sick people This is possibly the best way to provide the patients with the best possible
+care in the comfort of their homes. This web app will help patients to register appointments, get
+prescriptions from doctors, patients also have the comfort to choose their doctors, doctors can
+update their previous prescription as well as Doctors also can benefit from this since it is easy to
+access and it has an online payment method. They can easily track their appointment. This is a
+user-friendly web application which may help people in their emergency times. In addition,
+Emergency services like- oxygen, ambulance, and blood bank service can be provided to the
+patients. This web app for a great purpose, it will be providing a quick service to all, regardless of
+one’s gender, status, age. Where no one will be neglected or less valued. MediCareBD is the nonstop service center that comes with a good range of services to provide. Here the services are fast
+and efficient. Patient’s health is the first priority of this web app. This is a user-friendly based web
+app so anyone can use this app for their emergency situation.
+* User can be any sick people
+* User can be admin
+* User can be doctor
+* User can be emergency help service provider
+
+# 2.2 User needs:
+Patients and Doctors will be using this web application for appointment purposes.
+Users or patients can have prescriptions and consultancy from doctors. They can find information
+about the service system as well. They can also pay the fee through online payment.
+Users can easily book their appointment. On the other hand, Doctors Will be able to track his
+appointment using this application. This web app for a great purpose, it will be providing a quick
+service to all, regardless of one’s gender, status, age. Where no one will be neglected or less valued.
+MediCareBD is the non-stop service center that comes with a good range of services to provide.
+Here the services are fast and efficient. Patient’s health is the first priority of this web app. This is
+a user-friendly based web app.
