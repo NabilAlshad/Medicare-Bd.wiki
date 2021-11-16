@@ -1,10 +1,10 @@
 Date/Location: 08-11-2021, Google Meet
 
-Attendees: Fabiha Noor (FN), Jefrina Jahangir (JJ), Quazi Md. Nabil Alshad (NA),Bupasha A Noor Rahman Khan (BN)
+Attendees: Fabiha Noor (FN), Jefrina Jahangir (JJ), Quazi Md. Nabil Alshad (NA), Bupasha A Noor Rahman Khan (BN)
 
 Start Time: [09:03]
 
-End Time: []
+End Time: [10:45]
 
 # Decisions
   
@@ -19,9 +19,10 @@ End Time: []
 *  Completing SRS
 *  Research about coding standards
 
-Action	Allocated team member(s)	deadline
-Create Trello board	NA, FN	08/11/2021
-Create GitHub repo	NA	15/11/2021
-Create Slack channel	FN	08/11/2021
-Completing SRS	JJ, FN, NA, BN	15/11/2021
-Research about coding standards	JJ, FN, NA, BN	15/11/2021
+|Action|                Allocated team member(s)|	deadline
+|:------|:------|:-------
+|Create Trello board	|NA, FN|	08/11/2021
+|Create GitHub repo	|NA|            15/11/2021
+|Create Slack channel	|FN|	        08/11/2021
+|Completing SRS	        |JJ, FN, NA, BN|15/11/2021
+|Research about coding standards	|JJ, FN, NA, BN	|15/11/2021
