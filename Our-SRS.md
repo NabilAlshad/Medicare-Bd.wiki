@@ -22,3 +22,29 @@ benefit clients or users.
 * Project Testers: This SRS may be used by testers to conduct software testing in accordance
 with specifications. This will improve testing coordination since testers will be able to effectively
 choose where to look and what issue or bug to check for.
+
+# 1.4 Product Scope
+This project will be the middleman between the doctor and the patient. We often have some
+information gaps and communication problems between doctors and patients. Our web application
+will have some features which will help a patient to have better communication service.
+## 1. Benefits:
+* Users can sign in and sign up as well login and log out in our page.
+* Users can get appointments by choosing their own doctor by time and serial.
+* Doctors can provide prescription for their patients.
+* Doctors can update their previous prescription.
+* Users can receive emergency care such as oxygen, ambulance, and blood bank
+services.
+* Users can get information about how much oxygen are available.
+* Users can make an emergency ambulance service request.
+* There will be a payment system so that after getting appointment of a doctor, user
+can pay for it.
+## 2. Objectives:
+* To provide the middleman service between doctor and patient.
+* To let the user know more about doctor details.
+* To provide user access to the prescriptions anytime and anywhere.
+* 3. Goals:
+* Our goal is to make the doctor patient path more transparent with our features.
+* Our goal is to help users by providing health service information online.
+
+# 1.5 Risk Definition
+* The user’s and doctor’s activity may be interrupted due to poor network.
