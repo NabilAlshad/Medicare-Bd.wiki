@@ -122,12 +122,12 @@ Technologies for implementation:
 
 #  3. Requirements
 
-**## 3.1 Functional Requirements:**
+## 3.1 Functional Requirements:
 
 ** 1. As a user (admin)**
       He/she can update information regarding doctors, and the service system as well as they can view the whole system.
 
-**### confirmation:**
+### confirmation:
       * Admin has to answer some questions for login and another admin can make anyone as admin.
       * After login as admin, they need to go to the View profile.
       * admin can update doctor information such as list of specialist doctors
@@ -135,23 +135,23 @@ Technologies for implementation:
       * This information then replaces the old information with the database.
       * Admin can view the amount of oxygen, available blood group and available ambulance services. 
 
-**### 2. As a user (doctor\patient)**
+### 2. As a user (doctor\patient)
          anyone can be a user and the admin will decide it by their requirement.
 
-**### confirmation:**
+### confirmation:
 
       * User has to put name, email id, password, address, contact number, category
       * After confirmation of login, users can view their particular services.
       *  User can update and delete their information 
 
 
-**##  3. As a user (patient)**
+##  3. As a user (patient)
          I can search for available doctors of a particular field. So, that I can choose my own doctors
      •	The user should be able to enter the first name of a doctor to searched for
      •	The system displays all doctors to the patient as their criteria.
      •	The system shall display the doctor available time.
 
-**  ##  4. As a user (patient)**
+  ##  4. As a user (patient)
            I want to book an appointment so that I can see the doctor and take proper medication for my illness.
 
 ### Confirmation:
@@ -162,9 +162,9 @@ Technologies for implementation:
 * 	User has to set a date and time to fix an appointment.
 * 	If the date and time matches with doctors selected timing, then user can see his/her appointment as booked.
 
-## 5.As a user (patient)
+##  5.As a user (patient)
 
-I want to see my prescription in my profile, so that I can use it later or get help from it.
+   I want to see my prescription in my profile, so that I can use it later or get help from it.
 
 ### Confirmation:
 * Users can select the option where he/she can see the prescription.
