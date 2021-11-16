@@ -161,7 +161,7 @@ I want to book an appointment so that I can see the doctor and take proper medic
 * User has to set a date and time to fix an appointment.
 * If the date and time matches with doctors selected timing, then user can see his/her appointment as booked.
 
-**5.As a user (patient)**
+**5. As a user (patient)**
 I want to see my prescription in my profile, so that I can use it later or get help from it.
 
 **Confirmation:**
