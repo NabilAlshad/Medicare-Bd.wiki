@@ -9,7 +9,8 @@ End Time: [10:45]
 # Decisions
   
 * JavaScript language is selected for Project.
-* Mongoose (mongodb framework) and Express JS (A node Js framework) are selected.
+* For Front-end React has been selected which is a javascript library.
+* For database Mongoose (mongodb framework) and backend  Express JS (A node Js framework) are selected.
 
 # Actions
 
