@@ -4,11 +4,13 @@ Noor Rahman Khan (BN)
 Start Time: [09:20]
 End Time: [10:30]
 
-# Decisions =========
+# Decisions
+
 • JavaScript standard format for coding will be used as a Coding standard for the project.
 • Documentation tool “react-doc-generator” is selected for the project.
 
-# Actions =======
+# Actions 
+
 • Complete Coding standard.
 • Complete Documentation tool.
 • Complete Use case details draft for each function.
