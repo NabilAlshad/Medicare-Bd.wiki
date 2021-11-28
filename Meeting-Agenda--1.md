@@ -1,5 +1,4 @@
-# Meeting Agenda (Part-1)
-
+# Meeting Agenda 
 **Date/Location:** Google Meet, 08-November-2021 at 10.00 PM
 
 ## Information Updates/Reminders
