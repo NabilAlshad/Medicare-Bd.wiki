@@ -126,7 +126,7 @@ Users are familiar with web browsing and can interact with websites.
 * Users are familiar with web browsing and can interact with website.
 * User has to register on the system.
 * User has to log into the system for requesting or donating blood.
-### ## Postcondition:
+### Postcondition:
 * Successful: User can request for blood successfully.
 * Unsuccessful: Due to too many serve r requests, sometime user can’t request for blood. User can see an error message and system are asking for try again.
 * Exception: Stay in the same page if possible.
