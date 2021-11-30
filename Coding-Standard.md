@@ -36,9 +36,9 @@ Always put spaces around operators ( = + / * ), and after commas:
 ### Examples:
 var x = y + z;
 var values = ["Volvo", "Saab", "Fiat"];
-Code Indentation
+## Code Indentation
 Always use 4 spaces for indentation of code blocks:
-##  Functions:
+Functions:
 function ToCelsius (fahrenheit) {
     return (5/9) * (fahrenheit-32);
 }
