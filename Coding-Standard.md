@@ -48,7 +48,7 @@ If a JavaScript statement does not fit on one line, the best place to break it, 
 ### Example:
 document.getElementById("demo").innerHTML =
 "Hello Dolly.";
-Arrays 
+## Arrays 
 Creating arrays in JavaScript should be done using the shorthand [] constructor rather than the new Array() notation.
 
 ### Example:
@@ -58,8 +58,8 @@ Var myArray = [];
 We can initialize an array during construction:
 ### Example:
 var myArray = [1, ‘WordPress’ , 2, ‘Blog’ ];
-Functions
-Function and method names
+## Functions
+### Function and method names
 
 Function names should begin with the name of the module or theme declaring the function, so as to avoid name collisions.
 ### Example:
