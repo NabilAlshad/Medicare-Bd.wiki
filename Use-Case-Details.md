@@ -130,23 +130,3 @@ Users are familiar with web browsing and can interact with websites.
 * Successful: User can request for blood successfully.
 * Unsuccessful: Due to too many serve r requests, sometime user can’t request for blood. User can see an error message and system are asking for try again.
 * Exception: Stay in the same page if possible.
-
-# 7.Title: Ratings for on Demand Doctors
-## Actor: User
-### Scenario:
-* Users can look up for ratings for top recommended doctors who are rated by the users.
-* Users can rate the doctor according to their experience with the doctor.
-* The site uses a 5-point rating system.
-### Exception:
-* To see the ratings user has to login at first.
-### Precondition:
-* Users have devices that support internet service.
-* Users have internet connection.
-* User has to log into the system.
-### Postcondition:
-* Successful: User can see ratings and give ratings for recommended doctors.
-* Unsuccessful: without login user can’t see the ratings.
-* Exception: for seeing ratings login is a must.
-
-
-
