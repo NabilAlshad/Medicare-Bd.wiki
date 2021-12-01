@@ -82,54 +82,54 @@ Users are familiar with web browsing and can interact with websites.
 * E-mail can store in spam.
 ### Precondition:
 * Patient must have the valid email id
-* Patient must be login with the system as patient 
-* Patient must have an appointment schedule with the doctor.
+* Patient must be login with the system as a patient 
+* Patient must have an appointment scheduled with the doctor.
 * Patient must have strong internet connection for video meeting
-* Patient must be used the device which have camera.
+* Patient must be used the device which has a camera.
 ### Postcondition:
-* Successful: User can get the meeting link and contact with the doctor successfully in live video meeting.
-* Unsuccessful: User can’t get the meeting link and sending a message to wait for a minute.
-* Exception: Handling too many users request at the same time can slow down server.
+* Successful: The user can get the meeting link and contact the doctor successfully in live video meetings.
+* Unsuccessful: User can’t get the meeting link and sends a message to wait for a minute.
+* Exception: Handling too many users' requests at the same time can slow down the server.
 
 
-# 5.Title: Oxygen service
+# 5. Title: Oxygen service
 ## Actor:  user
 ### Scenario: 
 * User has put his/her name, age, contact number and house address to request an oxygen service.
 * User will be able to see if the oxygen service is available or not.
 * User can view oxygen service details.
-* User can request for more oxygen service reservation.
+* User can request more oxygen service reservations.
 ### Exception: 
 * Handling an excessive number of user requests at once can cause the server to slow down.
 ### Precondition:
-* Patient have a device with internet connectivity.
-* Patient are familiar with web browsing.
-* Patient are registered.
-* Patient are logged in.
-* Patient have the service providers contact number.
+* Patient has a device with internet connectivity.
+* Patients are familiar with web browsing.
+* Patients are registered.
+* Patients are logged in.
+* Patient has the service provider's contact number.
 ### Postcondition:
 * Successful: Users can get the Oxygen services.
 * Unsuccessful: Due to network error or heavy traffic, users can’t contact the service providers.
-* Exception: Stay in the same page if possible.
+* Exception: Stay on the same page if possible.
 
 # 6.Title: Blood Bank Service.
 ## Actor: User
 ### Scenario:
-* User has to put his/her name, age, blood group, contact number, email id and address to request for blood.
+* User has to put his/her name, age, blood group, contact number, email id, and address to request for blood.
 * User can search for blood by blood group to check it’s available or not. 
 ### Exception:
 * Too many server requests are not controllable for the server.
-* Too much user at a same time can cause server traffic.
+* Too many users at the same time can cause server traffic.
 ### Precondition:
 * Users have devices that support internet service.
-* Users have internet connection.
-* Users are familiar with web browsing and can interact with website.
+* Users have an internet connection.
+* Users are familiar with web browsing and can interact with websites.
 * User has to register on the system.
 * User has to log into the system for requesting or donating blood.
 ### Postcondition:
-* Successful: User can request for blood successfully.
-* Unsuccessful: Due to too many serve r requests, sometime user can’t request for blood. User can see an error message and system are asking for try again.
-* Exception: Stay in the same page if possible.
+* Successful: User can request blood successfully.
+* Unsuccessful: Due to too many server requests, sometimes users can’t request blood. User can see an error message and the system are asking for a try again.
+* Exception: Stay on the same page if possible.
 
 
 # 7. Medical-Healthcare Newsfeed.
@@ -166,9 +166,9 @@ Users are familiar with web browsing and can interact with websites.
 * Patient gave wrong info or address.
 
 ### Precondition:
-* Patient must need to register before make a request or book.
-* Patient needs to check availability before making request.
-* Patient needs to have internet connection.
+* Patient must need to register before making a request or book.
+* Patient needs to check availability before making the request.
+* Patient needs to have an internet connection.
 * Patients are familiar with web browsing and can interact with the website.
 
 ### Postcondition:
@@ -187,7 +187,7 @@ Users are familiar with web browsing and can interact with websites.
 ### Exception:
 * Server returning 404 messages because of heavy traffic.
 * Corresponding doctors are not available.
-* Patients preferred time is not the same as healthcare doctor time.
+* Patient's preferred time is not the same as healthcare doctor time.
 * Patient cannot make an appointment due to database issue
 
 ### Precondition:
@@ -198,6 +198,40 @@ Users are familiar with web browsing and can interact with websites.
 
 ### Postcondition:
 * Successful: Patient successfully makes an appointment.
-* Unsuccessful: The patient can access the web portal and failed to submit the request.
+* Unsuccessful: The patient can access the web portal and fail to submit the request.
 * Exception: Stay in the portal but cannot make a request.
+
+# 10. Title: Patient portal
+## Actor:  User
+### Scenario: 
+*The user has to put a name, email id, password, address, contact number, category.
+*After confirmation of login, users can view their particular services. 
+*Users can Check the doctor list and can search doctors by their needs.
+*Users can get prescription services.
+*Users can take the appointment schedules.
+*Users can view the newsfeed where they can get the recently health-related issues.
+*After confirmation of the appointment, the scheduled patient can send payment through the stripe.
+
+### Exception:
+* User Input error.
+* Stay on the same page if possible.
+* Too many servers' request for taking appointments is not controllable for the server.
+### Precondition:
+* User must have an account with the system.
+* User must have an internet connection.
+* User must have the proper knowledge about how to use web applications.
+
+### Postcondition:
+* Successful: Users can view all the activities on this page.
+* Unsuccessful: User can’t log in to doctor portal and showing an error message.
+* Exception: Stay on the same page if possible.
+
+
+
+
+
+
+
+
+
 
