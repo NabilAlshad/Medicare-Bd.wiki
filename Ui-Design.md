@@ -19,3 +19,15 @@
 ## Blood Bank Service
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Blood%20Bank%20Service.jpg)
+
+## NewsFeed Section
+
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/newsfeed.jpg)
+
+## Patient Appointment
+
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/appointment.jpg)
+
+## Ambulance Service
+
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/ambulance.jpg)
