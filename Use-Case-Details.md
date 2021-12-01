@@ -250,6 +250,48 @@ Users are familiar with web browsing and can interact with websites.
 * Unsuccessful: User can’t login in admin portal and showing error message.
 * Exception: Stay in the same page if possible.
 
+# 12.Title: Prescription Service
+## Actor:  User
+### Scenario:
+* User has put his/her name, contact number and medicine details to send prescription details to a patient.
+* User can create and update the previous prescription.
+* User send the prescription pdf to the patient.
+### Exception:
+* User Input error.
+* Stay in the same page if possible.
+
+### Precondition:
+* For sending prescription pdf to the patient, patient must have an appointment setup with that doctor.
+* User must be login with the system.
+* For sending the prescription to the patient user must have the full information about the patient 
+### Postcondition:
+* Successful: User can get the Prescription PDF.
+* Unsuccessful: User can’t get the Prescription PDF and showing error message 
+* Exception: Stay in the same page if possible.
+
+# 13.Title: Doctor panel
+## Actor:  User
+### Scenario: 
+* User has to put name, email id, password, address, contact number, category.
+* After confirmation of login, users can view their particular services. 
+* User can update and delete their information.
+* User can provide prescription services and can update previous prescriptions.
+* User can view the appointment schedules.
+* After confirmation of appointment schedule doctor can receive payment through the stripe.
+### Exception:
+* User Input error.
+* Too much patient in a day can cause time miss management.
+* User must be active in online and update his schedules regularly otherwise patient can’t get proper information for taking appointment.
+### Precondition:
+* User must have an account with the system.
+* User must have an internet connection.
+* User must have the proper knowledge about how to run web applications.
+### Postcondition:
+* Successful: User can view all the activities of this page.
+* Unsuccessful: User can’t login in doctor portal and showing error message.
+* Exception: Stay in the same page if possible.
+
+
 
 
 
