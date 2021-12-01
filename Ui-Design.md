@@ -16,6 +16,9 @@
 ## Admin Portal
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Admin%20Panel.jpg)
 
+## Patient Portal
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Patient%20Portal.jpg)
+
 ## Blood Bank Service
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Blood%20Bank%20Service.jpg)
