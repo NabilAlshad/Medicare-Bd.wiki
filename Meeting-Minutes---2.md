@@ -7,7 +7,7 @@ End Time: [10:30]
 # Decisions
 
 • JavaScript standard format for coding will be used as a Coding standard for the project.
-• Documentation tool “react-doc-generator” is selected for the project.
+• Documentation tool “js Doc” is selected for the project.
 
 # Actions 
 
