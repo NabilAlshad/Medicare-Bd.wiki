@@ -20,6 +20,10 @@
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Blood%20Bank%20Service.jpg)
 
+## Oxygen Service
+
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Oxygen%20Service.jpg)
+
 ## NewsFeed Section
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/newsfeed.jpg)
