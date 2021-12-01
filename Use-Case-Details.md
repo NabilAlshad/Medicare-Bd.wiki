@@ -1,7 +1,7 @@
 # Use Case Details
 
 # 1.Title: Registration/Sign up
-## Actor: Doctor, User, Admin
+## Actor: Doctor, Patient, Admin, Service Provider
 ### Scenario:
 * Doctor can view the sign up page.
 * Doctor has to put his/her name, contact number, email id and password.
