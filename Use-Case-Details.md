@@ -130,3 +130,74 @@ Users are familiar with web browsing and can interact with websites.
 * Successful: User can request for blood successfully.
 * Unsuccessful: Due to too many serve r requests, sometime user can’t request for blood. User can see an error message and system are asking for try again.
 * Exception: Stay in the same page if possible.
+
+
+# 7. Medical-Healthcare Newsfeed.
+## Actor: Healthcare system
+### Scenario:
+* The System’s Feed will provide health-related news all over the world.
+* System shows news data from a database that is already stored in MongoDB.
+* System can provide proper medical and healthcare news to spread awareness.
+
+### Exception:
+* Server is down and returning 404, database is down by handling frequent GET requests.
+* Website frontend CSS issue for not aligning newsfeed properly.
+
+### Precondition:
+* System needs to be up and running.
+* Database has a low request at a time to handle
+* High internet connection is necessary.
+
+### Postcondition:
+* Successful: The system can show news daily basis.
+* Unsuccessful: The system cannot properly show newsfeed to the general people and patients.
+* Exception: System Service hanged and cannot perform GET request.
+
+# 8. Ambulance Booking and Availability Check.
+## Actor: Patient
+### Scenario:
+* Registered Patients can check ambulance availability.
+* Patient can request an emergency healthcare ambulance service.
+* Patient can book ambulance service for patients.
+
+### Exception:
+* Too many server requests at a time.
+* Requested ambulances are not available.
+* Patient gave wrong info or address.
+
+### Precondition:
+* Patient must need to register before make a request or book.
+* Patient needs to check availability before making request.
+* Patient needs to have internet connection.
+* Patients are familiar with web browsing and can interact with the website.
+
+### Postcondition:
+* Successful: Patient can book for an ambulance service.
+* Unsuccessful: Patient cannot access ambulance availability list on the portal.
+* Exception: Stay on the same page if possible.
+
+
+# 9. Patient Appointment.
+## Actor: Patient
+### Scenario:
+* Patients can log in to the portal.
+* Patient can check for his/her appropriate conditional doctor.
+* Patient makes an appointment request to a corresponding doctor.
+
+### Exception:
+* Server returning 404 messages because of heavy traffic.
+* Corresponding doctors are not available.
+* Patients preferred time is not the same as healthcare doctor time.
+* Patient cannot make an appointment due to database issue
+
+### Precondition:
+* Patient needs to have an internet connection.
+* Patients have devices that support web browsers and JavaScript enabled.
+* Patients need to be logged in before requesting an appointment.
+* Patients need to search for the time, doctors or check the available doctor list.
+
+### Postcondition:
+* Successful: Patient successfully makes an appointment.
+* Unsuccessful: The patient can access the web portal and failed to submit the request.
+* Exception: Stay in the portal but cannot make a request.
+
