@@ -291,14 +291,26 @@ Users are familiar with web browsing and can interact with websites.
 * Unsuccessful: User can’t login in doctor portal and showing error message.
 * Exception: Stay in the same page if possible.
 
-
-
-
-
-
-
-
-
+# 14.Title: Medicine service
+## Actor: User 
+### Scenario:
+* User has to put name, email id, password, address, contact number, category.
+* User have to put the medicine name to search for similar medicine.
+* User can buy medicine through the payment option.
+* User can view the medicine indication.
+* User can view the medicine price.
+### Exception:
+* User Input error.
+* Too much user at a time can make the server down.
+### Precondition:
+* User must have an account with the system.
+* User must have an internet connection.
+* User must have the proper knowledge about how to run web applications.
+* User must have the sufficient balance to buy a medicine.
+### Postcondition:
+* Successful: User can view all the activities of this page and can buy medicine.
+* Unsuccessful: User can’t login in patient panel and can’t go through this page as well as showing an error message.
+* Exception: Stay in the same page if possible.
 
 
 
