@@ -226,6 +226,32 @@ Users are familiar with web browsing and can interact with websites.
 * Unsuccessful: User can’t log in to doctor portal and showing an error message.
 * Exception: Stay on the same page if possible.
 
+# 11.Title: Admin Panel
+## Actor:  user
+### Scenario:
+* Admin can update information regarding doctors, and the service system as well as they can view the whole system.
+* Admin can make anyone as admin. 
+* After login as admin, they can View whole profile. 
+* Admin can update doctor information such as list of specialist doctors and they will enter the new information. This information then replaces the old information with the database.
+* Admin can view the amount of oxygen, available blood group, available ambulance and available medicine services.
+* Admin can see the profile of service providers. 
+### Exception: 
+* User Input error.
+* Too much user at a time can make the server down.
+* User must be active in online and update all the information regularly otherwise the system will not run smoothly.
+### Precondition:
+* User must have an account with the system.
+* User must have an internet connection.
+* User must have the proper knowledge about how to run web applications.
+
+### Postcondition:
+
+* Successful: User can view all the activities of this page.
+* Unsuccessful: User can’t login in admin portal and showing error message.
+* Exception: Stay in the same page if possible.
+
+
+
 
 
 
