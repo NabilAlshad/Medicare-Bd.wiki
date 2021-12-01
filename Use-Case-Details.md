@@ -204,13 +204,13 @@ Users are familiar with web browsing and can interact with websites.
 # 10. Title: Patient portal
 ## Actor:  User
 ### Scenario: 
-*The user has to put a name, email id, password, address, contact number, category.
-*After confirmation of login, users can view their particular services. 
-*Users can Check the doctor list and can search doctors by their needs.
-*Users can get prescription services.
-*Users can take the appointment schedules.
-*Users can view the newsfeed where they can get the recently health-related issues.
-*After confirmation of the appointment, the scheduled patient can send payment through the stripe.
+* The user has to put a name, email id, password, address, contact number, category.
+* After confirmation of login, users can view their particular services. 
+* Users can Check the doctor list and can search doctors by their needs.
+* Users can get prescription services.
+* Users can take the appointment schedules.
+* Users can view the newsfeed where they can get the recently health-related issues.
+* After confirmation of the appointment, the scheduled patient can send payment through the stripe.
 
 ### Exception:
 * User Input error.
