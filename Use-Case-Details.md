@@ -21,7 +21,7 @@ Users are familiar with web browsing and can interact with websites.
 * Exception: same name users will see a message to choose a unique name for signing up.
 
 # 2.Title: Log in
-## Actor: Doctor, User, Hospital
+## Actor: Doctor, Patient, Service Provider,Admin
 ### Scenario:
 * Doctor can view the login page.
 * Doctor has to give his username and password.
