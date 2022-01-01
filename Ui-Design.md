@@ -28,7 +28,7 @@
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Oxygen%20Service.jpg)
 
-## NewsFeed Section
+## Newsfeed Section
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/newsfeed.jpg)
 
@@ -39,3 +39,6 @@
 ## Ambulance Service
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/ambulance.jpg)
+
+## Video Meeting
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Video%20Meeting%20.JPG)
