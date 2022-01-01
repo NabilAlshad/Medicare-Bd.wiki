@@ -42,3 +42,5 @@
 
 ## Video Meeting
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Video%20Meeting%20.JPG)
+## Medicine Service
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Medicine%20Service.JPG)
