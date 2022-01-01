@@ -1,7 +1,4 @@
 
-***
-
-***
 # UI Design
 
 ## Registration/Signup
