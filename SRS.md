@@ -255,6 +255,35 @@ I can see the newsfeed of the healthcare center regarding available doctors, med
 * User can get to about current doctors’ status and their medical career.
 * User can view the present world health organization’s (WHO) status.
 
+**12. As a user**
+I want to search some medicine which are prescribed. 
+so that, I can get medicine. 
+
+**Confirmation:** 
+* User have to put the medicine generic name to search for similar medicine brands. 
+* User can also search by medicine name. 
+* User can view the medicine indication. 
+* User can view the medicine price. 
+* User can Buy the medicine. 
+
+**13. As a user**  
+I want to meet-up with the doctor. So that I take proper instruction to get well soon. 
+
+**Confirmation:**  
+* User must have the valid email id. 
+* User must be login with the system as patient. 
+* User must have an appointment schedule with the doctor. 
+* User must be used the device which have camera. 
+* User must be joining the valid meet link which he got from the system. 
+
+**14. As a user(Patient)**  
+He/she can look up for ratings for top recommended doctors who are rated by the users and he/she can 
+also rate the doctor according to their experience with the doctor. 
+ 
+**Confirmation:** 
+* Users can look up for ratings for top recommended doctors who are rated by the users. 
+* Users can rate the doctor according to their experience with the doctor. 
+* The site uses a 5-point rating system.
 
 ##  3.2 Non Functional Requirements:
 
