@@ -246,6 +246,16 @@ I want to get emergency services such as ambulance services, oxygen services and
 * Users can view full details of these ambulance, oxygen and blood bank services.
 * Users can request for these services.
 
+**11. As a user (Patient)**
+I can see the newsfeed of the healthcare center regarding available doctors, medical facilities so that, I can get up to date with the current situation.
+
+**Confirmation:**
+* User has to select the newsfeed option.
+* User can also filter their need using keywords.
+* User can get to about current doctors’ status and their medical career.
+* User can view the present world health organization’s (WHO) status.
+
+
 ##  3.2 Non Functional Requirements:
 
 ###  Performance Requirements:
