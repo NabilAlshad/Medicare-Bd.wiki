@@ -17,6 +17,9 @@
 ## Admin Portal
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Admin%20Panel.jpg)
 
+payment system
+
+
 ## Patient Portal
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Patient%20Portal.jpg)
 
@@ -44,3 +47,10 @@
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Video%20Meeting%20.JPG)
 ## Medicine Service
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Medicine%20Service.JPG)
+
+## Payment System
+
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/paymentSystem.jpg)
+
+## prescription service
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/prescription.jpg)
