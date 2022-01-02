@@ -43,6 +43,10 @@ payment system
 
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/ambulance.jpg)
 
+## Home Page
+
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Home%20Page.JPG)
+
 ## Video Meeting
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Video%20Meeting%20.JPG)
 ## Medicine Service
