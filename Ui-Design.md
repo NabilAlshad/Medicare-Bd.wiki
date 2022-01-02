@@ -54,3 +54,6 @@ payment system
 
 ## prescription service
 ![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/prescription.jpg)
+
+## Ratings for on Doctor Demand
+![](https://github.com/NabilAlshad/project-cse327/blob/main/wiki_ui_design_images/Rating%20on%20Doctor%20Demand.jpg)
