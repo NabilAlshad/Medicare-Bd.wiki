@@ -23,9 +23,9 @@ A test runner is a library or tool that picks up an assembly (or a source code d
 A test case is usually a single step, or occasionally a sequence of steps, to test the correct behavior/functionality, features of an application.
 
 ## Usage:
-Import functions.js file into functions. Test.js
-In the functions.test.js file test function starts with test()
-From terminal run common  npm jest
+* Import functions.js file into functions. Test.js
+* In the functions.test.js file test function starts with test()
+* From terminal run common  npm jest
 
 
 ## Functions to test:
